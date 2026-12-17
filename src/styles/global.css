@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600;700&display=swap');
+
+:root {
+    /* Primary, Secondary & Natural Colors (Nano Banana 2) */
+    --color-primary: #F2B705;
+    --color-primary-hover: #D9A304;
+    --color-secondary: #D94E34;
+    --color-secondary-hover: #BD3E27;
+    --color-natural: #2E5A36;
+
+    /* Neutral Colors */
+    --color-light: #FFFFFF;
+    --color-bg-neutral: #F5F5F5;
+    --color-stroke: #D4D4D4;
+    --color-muted: #555555;
+    --color-dark: #1A1A1A;
+    --color-black: #000000;
+
+    /* Tipografia */
+    --font-headline: 'Bebas Neue', sans-serif;
+    --font-body: 'Inter', sans-serif;
+
+    /* Escala Tipográfica */
+    --text-h1: 64px;
+    --text-h2: 48px;
+    --text-h3: 40px;
+    --text-h4: 35px;
+    --text-h5: 30px;
+    --text-h6: 25px;
+    --text-body: 18px;
+    --text-button: 18px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    font-size: var(--text-body);
+    font-weight: 400;
+    color: var(--color-dark);
+    background-color: var(--color-light);
+    line-height: 1.5;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-headline);
+    font-weight: 400;
+    letter-spacing: 0.5px;
+}
+
+h1 { font-size: var(--text-h1); line-height: 1.05; }
+h2 { font-size: var(--text-h2); line-height: 1.1; }
+h3 { font-size: var(--text-h3); line-height: 1.1; }
+h4 { font-size: var(--text-h4); line-height: 1.15; }
+h5 { font-size: var(--text-h5); line-height: 1.2; }
+h6 { font-size: var(--text-h6); line-height: 1.2; }

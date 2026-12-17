@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mattarello - Gastronomia Artesanal</title>
+    <link rel="stylesheet" href="./src/styles/global.css">
+    <link rel="stylesheet" href="./src/styles/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="container nav-content">
+            <a href="#" class="logo">
+    <span class="logo-badge"><i class="fa-solid fa-utensils"></i></span>
+    <span>MATTARELLO</span>
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="#mais-pedidos">Cardápio</a></li>
+                    <li><a href="#emporio">Empório IGP</a></li>
+                    <li><a href="#promo">Promoções</a></li>
+                    <li><a href="#jornal">Jornal</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="#carrinho" class="cart-icon" aria-label="Carrinho">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </a>
+                <a href="#mais-pedidos" class="btn btn-primary">PEDIR AGORA</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <span class="hero-tag">DESDE 1978 • TRADIÇÃO ARTESANAL</span>
+                    <h1>O AUTÊNTICO SABOR DA ITÁLIA, ENTREGUE ONDE VOCÊ ESTIVER.</h1>
+                    <p class="hero-subtitle">PRATOS ARTESANAIS PREPARADOS NA HORA, INGREDIENTES FRESCOS CERTIFICADOS DOP E IGP E ENTREGA RÁPIDA EM ATÉ 30 MINUTOS NA SUA CASA.</p>
+                    <div class="hero-buttons">
+                        <a href="#mais-pedidos" class="btn btn-primary">PEDIR AGORA</a>
+                        <a href="#emporio" class="btn btn-secondary">Explorar o Empório</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="https://images.unsplash.com/photo-1498579150354-977475b7ea0b?auto=format&fit=crop&w=1200&q=85" alt="Mesa Italiana e Massa Fresca">
+                </div>
+            </div>
+        </section>
+
+        <div class="benefits-bar">
+            <div class="container benefits-grid">
+                <div class="benefit-item">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <span>ENTREGA RÁPIDA</span>
+                </div>
+                <div class="benefit-item">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <span>INGREDIENTES DOP &amp; IGP</span>
+                </div>
+                <div class="benefit-item">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <span>100% ARTESANAL</span>
+                </div>
+                <div class="benefit-item">
+                    <i class="fa-solid fa-circle-check"></i>
+                    <span>AVALIAÇÃO 4.9</span>
+                </div>
+            </div>
+        </div>
+
+        <section id="mais-pedidos">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <h2>OS MAIS PEDIDOS</h2>
+                        <p class="section-subtitle">Os favoritos dos nossos clientes, preparados na hora para você.</p>
+                    </div>
+                    <a href="#emporio" class="btn btn-secondary btn-sm">VER TODOS</a>
+                </div>
+
+                <div class="grid-4">
+                    <article class="card">
+                        <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=700&q=80" alt="Tagliatelle ao Ragù Toscano">
+                        <div class="card-body">
+                            <div class="rating"><i class="fa-solid fa-star"></i> 4.9 • TOSCANA</div>
+                            <h3 class="card-title-regular">TAGLIATELLE AO RAGÙ</h3>
+                            <p class="price">R$ 54,90</p>
+                            <button class="btn btn-primary btn-full">ADICIONAR</button>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <img src="https://images.unsplash.com/photo-1587740908075-9e245070dfaa?auto=format&fit=crop&w=700&q=80" alt="Ravioli Ricotta e Limão">
+                        <div class="card-body">
+                            <div class="rating"><i class="fa-solid fa-star"></i> 4.9 • SICÍLIA</div>
+                            <h3 class="card-title-regular">RAVIOLI RICOTA E LIMÃO</h3>
+                            <p class="price">R$ 59,90</p>
+                            <button class="btn btn-primary btn-full">ADICIONAR</button>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=700&q=80" alt="Pizza Verace San Marzano">
+                        <div class="card-body">
+                            <div class="rating"><i class="fa-solid fa-star"></i> 4.8 • CAMPÂNIA</div>
+                            <h3 class="card-title-regular">PIZZA SAN MARZANO DOP</h3>
+                            <p class="price">R$ 49,90</p>
+                            <button class="btn btn-primary btn-full">ADICIONAR</button>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=700&q=80" alt="Tiramisù Artesanal">
+                        <div class="card-body">
+                            <div class="rating"><i class="fa-solid fa-star"></i> 5.0 • VÊNETO</div>
+                            <h3 class="card-title-regular">TIRAMISÙ ARTESANAL</h3>
+                            <p class="price">R$ 28,90</p>
+                            <button class="btn btn-primary btn-full">ADICIONAR</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="emporio" class="section-alt">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <h2>EMPÓRIO &amp; DESPENSA IGP</h2>
+                        <p class="section-subtitle">Excelências regionais selecionadas para levar nossa despensa até a sua casa.</p>
+                    </div>
+                </div>
+
+                <div class="grid-4">
+                    <article class="card">
+                        <img src="https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=700&q=80" alt="Azeite Extravirgem Prensado a Frio">
+                        <div class="card-body">
+                            <div class="rating"><i class="fa-solid fa-leaf"></i> ORGÂNICO</div>
+                            <h5>AZEITE EXTRAVIRGEM PRENSADO A FRIO</h5>
+                            <p class="description">Azeite de oliva extravirgem monocultivar Nocellara del Belice (500ml).</p>
+                            <div class="card-footer-inline">
+                                <span class="price">R$ 74,90</span>
+                                <button class="btn btn-primary btn-sm">ADICIONAR</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <img src="https://images.unsplash.com/photo-1551462147-ff29053bfc14?auto=format&fit=crop&w=700&q=80" alt="Paccheri de Gragnano IGP">
+                        <div class="card-body">
+                            <div class="rating"><i class="fa-solid fa-award"></i> TREFILADO EM BRONZE</div>
+                            <h5>PACCHERI DE GRAGNANO IGP</h5>
+                            <p class="description">Sêmola de grano duro 100% italiano, secagem lenta em baixa temperatura.</p>
+                            <div class="card-footer-inline">
+                                <span class="price">R$ 24,90</span>
+                                <button class="btn btn-primary btn-sm">ADICIONAR</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <img src="https://images.unsplash.com/photo-1486297678162-eb2a19b0a32d?auto=format&fit=crop&w=700&q=80" alt="Parmigiano Reggiano 36 Meses">
+                        <div class="card-body">
+                            <div class="rating"><i class="fa-solid fa-award"></i> DOP CERTIFICADO</div>
+                            <h5>PARMIGIANO REGGIANO 36 MESES</h5>
+                            <p class="description">Maturação natural nas montanhas, sabor intenso e textura quebradiça (300g).</p>
+                            <div class="card-footer-inline">
+                                <span class="price">R$ 52,90</span>
+                                <button class="btn btn-primary btn-sm">ADICIONAR</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=700&q=80" alt="Infuso de Limões da Sicília">
+                        <div class="card-body">
+                            <div class="rating"><i class="fa-solid fa-lemon"></i> SIRACUSA IGP</div>
+                            <h5>INFUSO DE LIMÕES DA SICÍLIA</h5>
+                            <p class="description">Licor artesanal obtido a partir das cascas frescas de limões femminello.</p>
+                            <div class="card-footer-inline">
+                                <span class="price">R$ 89,90</span>
+                                <button class="btn btn-primary btn-sm">ADICIONAR</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="promo">
+            <div class="container">
+                <div class="promo-banner">
+                    <div class="promo-image">
+                        <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=1100&q=85" alt="Mestre masseiro trabalhando">
+                    </div>
+                    <div class="promo-content">
+                        <span class="hero-tag">BEM-VINDO À FAMÍLIA</span>
+                        <h2>GANHE 20% DE DESCONTO NO PRIMEIRO PEDIDO!</h2>
+                        <p class="description promo-desc">Descubra o verdadeiro sabor da culinária italiana feita em casa. Use o código promocional ao finalizar o pedido.</p>
+                        <div class="coupon-badge">BENVENUTO20</div>
+                        <a href="#mais-pedidos" class="btn btn-primary">RESGATAR DESCONTO</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="jornal">
+            <div class="container">
+               <div class="section-header">
+                    <div>
+                        <h2>HISTÓRIAS &amp; RECEITAS DO MATTARELLO</h2>
+                        <p class="section-subtitle">Segredos dos nossos produtores, dicas de harmonização e cultura gastronômica.</p>
+                    </div>
+                    <a href="#jornal" class="btn btn-secondary btn-sm">VER JORNAL</a>
+                </div>
+
+                <div class="grid-3">
+                    <article class="card">
+                        <img src="https://images.unsplash.com/photo-1590502593747-42a996133562?auto=format&fit=crop&w=800&q=80" alt="Limões de Siracusa IGP">
+                        <div class="card-body">
+                            <div class="rating"><i class="fa-solid fa-book-open"></i> TERRITÓRIO</div>
+                            <h5>OS LIMÕES DE SIRACUSA IGP</h5>
+                            <p class="description">Uma viagem pelos pomares sicilianos onde nasce o perfume inconfundível dos nossos raviólis e infusões.</p>
+                            <div class="card-footer-inline">
+                                <span class="meta-text">4 MIN DE LEITURA</span>
+                                <a href="#jornal" class="btn btn-secondary btn-sm">LER ARTIGO</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=800&q=80" alt="Massa ao Pesto e Mantecatura">
+                        <div class="card-body">
+                            <div class="rating"><i class="fa-solid fa-fire-burner"></i> TÉCNICA</div>
+                            <h5>A ARTE DA MANTECATURA</h5>
+                            <p class="description">Como obter um creme perfeito usando apenas a água do cozimento, azeite extravirgem e Parmigiano.</p>
+                            <div class="card-footer-inline">
+                                <span class="meta-text">5 MIN DE LEITURA</span>
+                                <a href="#jornal" class="btn btn-secondary btn-sm">LER ARTIGO</a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=800&q=80" alt="Degustação de Queijos e Vinhos">
+                        <div class="card-body">
+                            <div class="rating"><i class="fa-solid fa-wine-glass"></i> HARMONIZAÇÃO</div>
+                            <h5>DEGUSTAÇÃO DE QUEIJOS E VINHOS</h5>
+                            <p class="description">O guia definitivo para harmonizar nossos queijos maturados com os melhores tintos encorpados.</p>
+                            <div class="card-footer-inline">
+                                <span class="meta-text">6 MIN DE LEITURA</span>
+                                <a href="#jornal" class="btn btn-secondary btn-sm">LER ARTIGO</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="container">
+                <div class="section-header">
+                    <h2>AVALIAÇÕES DE CLIENTES</h2>
+                </div>
+
+                <div class="grid-2">
+                    <div class="review-box">
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="review-text">"O tagliatelle ao ragù parece acabado de fazer pela nonna! Embalagem impecável, ingredientes super frescos e sabores realmente autênticos."</p>
+                        <span class="review-author">GIULIA FERRARI — SÃO PAULO</span>
+                    </div>
+
+                    <div class="review-box">
+                        <div class="stars">
+                            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="review-text">"Pedi os Paccheri de Gragnano e o Azeite Extravirgem do Empório: qualidade superior a qualquer empório tradicional. O Tiramisù é espetacular!"</p>
+                        <span class="review-author">LORENZO CONTI — CAMPINAS</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contato">
+        <div class="footer-top">
+            <div class="container footer-top-content">
+                <a href="#" class="logo">
+                    <span class="logo-badge"><i class="fa-solid fa-utensils"></i></span>
+                    <span>MATTARELLO BELLA ITALIA</span>
+                </a>
+                <p>LEVANDO A EXCELÊNCIA GASTRONÔMICA ITALIANA, A MASSA FRESCA ARTESANAL E OS PRODUTOS DOP DIRETAMENTE PARA A SUA MESA.</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-grid">
+                <div class="footer-col">
+                    <p>© Copyright 2026 - Mattarello Bella Italia Ltda. - Todos os direitos reservados.</p>
+                    <p>CNPJ 14.380.200/0001-21 / Alameda Lorena, 1496, Jardins, São Paulo/SP - CEP 01424-001</p>
+                </div>
+
+                <div class="footer-col">
+                    <h4>DESCUBRA</h4>
+                    <ul>
+                        <li><a href="#mais-pedidos">Cardápio do Dia</a></li>
+                        <li><a href="#emporio">Empório DOP &amp; IGP</a></li>
+                        <li><a href="#promo">Cupons e Promoções</a></li>
+                        <li><a href="#jornal">Jornal Mattarello</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>MATTARELLO</h4>
+                    <ul>
+                        <li><a href="#">Nossa História</a></li>
+                        <li><a href="#contato">Fale Conosco</a></li>
+                        <li><a href="#">Conta e Segurança</a></li>
+                        <li><a href="#">Trabalhe Conosco</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>SOCIAL</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="X Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
